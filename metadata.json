@@ -1,0 +1,6 @@
+{
+  "name": "SEVARTHI – Programme & Venue Management System",
+  "description": "Production programme scheduling, Sevarthi & AV Kit allocation, post-programme attendance reporting, and management analytics system powered by React, Google Apps Script, and Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
